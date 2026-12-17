@@ -185,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/mustafa-afzal/Leetcode/tree/master/0042-trapping-rain-water) |
+| [0062-unique-paths](https://github.com/mustafa-afzal/Leetcode/tree/master/0062-unique-paths) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mustafa-afzal/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/mustafa-afzal/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/mustafa-afzal/Leetcode/tree/master/0198-house-robber) |
@@ -247,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/mustafa-afzal/Leetcode/tree/master/0002-add-two-numbers) |
+| [0062-unique-paths](https://github.com/mustafa-afzal/Leetcode/tree/master/0062-unique-paths) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/mustafa-afzal/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0380-insert-delete-getrandom-o1](https://github.com/mustafa-afzal/Leetcode/tree/master/0380-insert-delete-getrandom-o1) |
 | [0973-k-closest-points-to-origin](https://github.com/mustafa-afzal/Leetcode/tree/master/0973-k-closest-points-to-origin) |
@@ -423,4 +425,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/mustafa-afzal/Leetcode/tree/master/0014-longest-common-prefix) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/mustafa-afzal/Leetcode/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
