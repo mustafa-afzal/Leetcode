@@ -1,15 +1,15 @@
 class Solution:
-    def carFleet(self, target: int, position: List[int], speed: List[int]) -> int:
-        pairs = sorted(zip(position, speed), reverse=True)
+    def carFleet(self, target: int, position: list[int], speed: list[int]) -> int:
         stack = []
-        for p, s in pairs:
-            time = (target - p) / s
-            stack.append(time)
-            if len(stack) >= 2 and stack[-1] <= stack[-2]:
-                stack.pop()
-        return len(stack)
+        cars = list(zip(position, speed))
+        cars.sort(reverse=True)
+        carFleets = 0
+        for i in range(len(cars)):
+            jumps = (target - cars[i][0]) / cars[i][1]
+            if stack and jumps <= stack[-1][1]:
+                continue
+            else:
+                stack.append((i, jumps))
+                carFleets += 1
             
-            
-
-
-
+        return carFleets
